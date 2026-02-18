@@ -1,0 +1,21 @@
+{
+  "name": "task-tracker-cli",
+  "version": "1.0.0",
+  "description": "Cli tool to track your tasks",
+  "main": "dist/server.js",
+  "bin": {
+    "github": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc ",
+    "dev": "node dist/server.js",
+    "link": "npm link"
+  },
+  "dependencies": {
+    "init": "^0.1.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3"
+  }
+}
